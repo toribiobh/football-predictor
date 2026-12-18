@@ -1,0 +1,26 @@
+{
+  "home_team": "Flamengo",
+  "away_team": "Palmeiras",
+  "league": "Brasileirão Série A 2026",
+  "league_avg_home_goals": 1.42,
+  "league_avg_away_goals": 1.08,
+  "home": {
+    "goals_scored_home_avg": 1.85,
+    "goals_conceded_home_avg": 0.95,
+    "elo": 1780
+  },
+  "away": {
+    "goals_scored_away_avg": 1.45,
+    "goals_conceded_away_avg": 1.20,
+    "elo": 1750
+  },
+  "elo_home_advantage": 85,
+  "max_goals": 6,
+  "market_odds": {
+    "home": 2.10,
+    "draw": 3.40,
+    "away": 3.60,
+    "over_2_5": 1.85,
+    "btts_yes": 1.70
+  }
+}
